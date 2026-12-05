@@ -7,7 +7,7 @@ on top, working directly with the people who use them.
 
 ## AI engineering
 
-- **MCP server for a data platform's assistant**: exposed Dataflow's AI assistant to Claude and
+- **MCP server for a data platform's assistant**: exposed a data platform's AI assistant to Claude and
   Cursor over MCP, with OAuth 2.1 sign-in and token-based authorization, human approval before
   destructive actions, and live progress over Server-Sent Events.
 - **Multi-agent assistant**: a root agent on Google ADK and Vertex AI that routes to specialist
